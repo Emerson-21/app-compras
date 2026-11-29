@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis Compras</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e7d32">
+  <link rel="apple-touch-icon" href="icono-192.png">
+</head>
+<body>
+  <h1>Mis Compras</h1>
+
+  <label>Tienda
+    <select id="tienda">
+      <option>Mayorista</option>
+      <option>Mercacol</option>
+      <option>Ara</option>
+      <option>D1</option>
+      <option>Dolacyty</option>
+      <option>Las Flores</option>
+      <option>Comida rápida</option>
+    </select>
+  </label>
+
+  <label>Mes <select id="mes"></select></label>
+  <label>Año <select id="anio"></select></label>
+
+  <input id="nombre" placeholder="Producto">
+  <input id="cantidad" placeholder="Cantidad o peso (ej: 2 kg)">
+  <input id="precio" type="number" placeholder="Precio">
+  <button id="agregar">Agregar</button>
+
+  <ul id="lista"></ul>
+
+  <button id="terminar">Terminar compra</button>
+  <div id="resumen"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
