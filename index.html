@@ -36,7 +36,35 @@
 
   <button id="terminar">Terminar compra</button>
   <div id="resumen"></div>
+  <hr>
+  <h2>Comparar compras</h2>
+  <label>Desde
+    <div class="dos">
+      <select id="cmpDesdeMes"></select>
+      <select id="cmpDesdeAnio"></select>
+    </div>
+  </label>
+  <label>Hasta
+    <div class="dos">
+      <select id="cmpHastaMes"></select>
+      <select id="cmpHastaAnio"></select>
+    </div>
+  </label>
+  <div id="comparacion"></div>
+
+  <hr>
+  <h2>Agregar factura con foto</h2>
+  <label>Tienda <select id="facTienda"></select></label>
+  <label>Mes <select id="facMes"></select></label>
+  <label>Año <select id="facAnio"></select></label>
+  <label>Foto de la factura
+    <input id="facFoto" type="file" accept="image/*">
+  </label>
+  <div id="facEstado"></div>
+  <div id="facLineas"></div>
 
   <script src="app.js"></script>
+  <script src="comparar.js"></script>
+  <script src="factura.js"></script>
 </body>
 </html>

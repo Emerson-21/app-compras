@@ -99,3 +99,38 @@ summary { font-weight: bold; font-size: 17px; }
 }
 
 .borrar-mes { background: #c62828; margin-top: 8px; }
+
+hr { margin: 28px 0; border: none; border-top: 2px solid #ddd; }
+
+.dos { display: flex; gap: 8px; }
+.dos select { flex: 1; }
+
+.tabla-scroll {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td {
+  padding: 8px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: right;
+  white-space: nowrap;
+}
+th:first-child, td:first-child {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  background: white;
+}
+tfoot td { font-weight: bold; }
+
+.barra-fila { margin-bottom: 10px; }
+.barra-fondo { background: #e0e0e0; border-radius: 6px; height: 14px; }
+.barra { background: #2e7d32; height: 14px; border-radius: 6px; }
+
+.secundario { background: #455a64; }
+#facEstado { margin: 10px 0; font-weight: bold; }
+pre { white-space: pre-wrap; font-size: 12px; }
