@@ -61,3 +61,41 @@ li button {
   border-radius: 8px;
   margin-top: 16px;
 }
+
+.item {
+  background: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.1);
+}
+.item input { margin-bottom: 6px; }
+
+#lista h3 { color: #2e7d32; margin: 16px 0 6px; }
+
+details {
+  background: #f4f6f8;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  padding: 10px;
+}
+summary { font-weight: bold; font-size: 17px; }
+
+.fila {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.quitar {
+  width: auto;
+  padding: 6px 12px;
+  font-size: 14px;
+  background: #c62828;
+  margin: 0;
+}
+
+.borrar-mes { background: #c62828; margin-top: 8px; }
